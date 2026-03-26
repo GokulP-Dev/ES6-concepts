@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Rewrite code with let and const
+        const name = "gokul";
+        const id = 101;
+        let age = 21;
+
+        console.log(`The name is:${name},the college id : ${id},The person age is:${age}`);
+        //Use template literals with variables
+        const native = "thanjavur";
+        const phNo = 9876543210;
+        const address = "kamarajar st";
+
+        //Create a function with default parameter values.
+        console.log(`my native is:${native},my phone number is:${phNo},my address is :${address}`)
+
+        const para = ()=>"visiting my website!";
+        console.log("Thanks for",para())
+
+
+        //Extract values from an array/object using destructuring
+        const student = {
+            name1 :"jothi",
+            id1 : 1,
+            course :"CSE"
+        };
+        const{name1 , id1} = student;
+        console.log(`Name:${name1}, Id:${id1} `);
+
+        //Copy an array using spread operator. 
+        const names1 = ["gokul","naveen","jayanthan"]
+        const names2 = ["sanjay","aashik"]
+        const combained = [...names1,...names2]
+        console.log("The names are:",combained);
+
+        //Write a function using rest operator.
+         
+           let student2 ={
+             name2 :"arun",
+             id2 :7,
+             mark1:81,
+             mark2:89,
+             mark3:97,
+             mark4:87,
+             mark5:95,
+           };
+           let{name2, id2, ...marks}= student2
+           console.log(name2);
+           console.log(id2);
+           console.log(marks);
+
+           const mul =(a,b) => a*b;
+           console.log("the multiple value is:",mul(20,10));
+
+           const single = y => y*y;
+           console.log("the value is:",single(90))
+
+          // Create a simple class with constructor and method
+
+          class car{
+            constructor(name) {
+                this.name = name;
+            }
+            drive() {
+                console.log(this.name + "is driving")
+            }
+          }
+          let c = new car("BMW");
+          c.drive();
+    </script>
+</body>
+</html>
